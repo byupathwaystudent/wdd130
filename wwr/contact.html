@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact us for questions about our rafting trips and services.">
+    <meta name="description" content="Contact White Water Rafting Company for questions, reservations, and information about our rafting services.">
     <meta name="author" content="Jomel">
-    <title>Contact Us - White Water Rafting</title>
+    <title>Contact Us | White Water Rafting</title>
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
@@ -24,90 +24,123 @@
     </header>
 
     <main>
-        <h1>Contact Us</h1>
 
-        <section class="contact-info">
-            <h2>Our Information</h2>
+        <h1>White Water Rafting Company</h1>
 
-            <p><strong>Address:</strong> 123 River Road, Adventure City</p>
-            <p><strong>Phone:</strong> (123) 456-7890</p>
-            <p><strong>Email:</strong> info@whitewaterrafting.com</p>
+        <!-- Company Information -->
+        <section class="company-info">
 
-            <iframe
-                src="https://maps.google.com/maps?q=Grand%20Canyon&t=&z=10&ie=UTF8&iwloc=&output=embed"
-                width="400"
-                height="300"
-                title="Map showing our location">
-            </iframe>
+            <h2>Contact Information</h2>
+
+            <p><strong>123 Main River Street</strong></p>
+            <p>Kolob, California</p>
+            <p>+1 999 999 9999</p>
+            <p>info@whitewater.com</p>
+
         </section>
 
+        <!-- Map and Contact Form -->
+        <div class="contact-container">
+
+            <div class="map">
+                <iframe
+                    src="https://maps.google.com/maps?q=Kolob%20Canyons&t=&z=10&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="300"
+                    title="Map showing our company location"
+                    loading="lazy">
+                </iframe>
+            </div>
+
+            <section class="contact-form">
+
+                <form>
+
+                    <div class="form-row">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your email" required>
+                    </div>
+
+                    <fieldset>
+                        <legend>Message Purpose</legend>
+
+                        <label for="general">
+                            <input type="radio" id="general" name="purpose" value="general">
+                            General Inquiry
+                        </label>
+
+                        <label for="reservation">
+                            <input type="radio" id="reservation" name="purpose" value="reservation">
+                            Reservation Question
+                        </label>
+
+                        <label for="suggestion">
+                            <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                            Website Suggestion
+                        </label>
+
+                    </fieldset>
+
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Type here..." required></textarea>
+                    </div>
+
+                    <div class="newsletter">
+                        <label for="subscribe">
+                            <input type="checkbox" id="subscribe" name="subscribe">
+                            Please subscribe me to the monthly newsletter
+                        </label>
+                    </div>
+
+                    <button type="submit">Get in Touch!</button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+        <!-- Employee Profiles -->
         <section class="employees">
-            <h2>Meet Our Team</h2>
 
-            <figure>
-                <img src="images/employee1.jpg" alt="John Smith">
-                <figcaption>John Smith - Rafting Guide</figcaption>
-            </figure>
+            <h2>We Are Here to Serve You</h2>
 
-            <figure>
-                <img src="images/employee2.jpg" alt="Sarah Jones">
-                <figcaption>Sarah Jones - Customer Service</figcaption>
-            </figure>
+            <div class="employee-container">
 
-            <figure>
-                <img src="images/employee3.jpg" alt="Michael Brown">
-                <figcaption>Michael Brown - Manager</figcaption>
-            </figure>
+                <figure>
+                    <img src="images/employee1.jpg" alt="First employee profile">
+                    <figcaption>John Smith - Rafting Guide</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee2.jpg" alt="Second employee profile">
+                    <figcaption>Sarah Jones - Customer Service</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/employee3.jpg" alt="Third employee profile">
+                    <figcaption>Michael Brown - Manager</figcaption>
+                </figure>
+
+            </div>
+
         </section>
 
-        <section class="contact-form">
-            <h2>Send Us a Message</h2>
-
-            <form>
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" required>
-
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
-
-                <fieldset>
-                    <legend>Purpose of Message:</legend>
-
-                    <label for="general">
-                        <input type="radio" id="general" name="purpose" value="general">
-                        General Inquiry
-                    </label>
-
-                    <label for="reservation">
-                        <input type="radio" id="reservation" name="purpose" value="reservation">
-                        Reservation Question
-                    </label>
-
-                    <label for="suggestion">
-                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
-                        Website Suggestion
-                    </label>
-                </fieldset>
-
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
-
-                <label for="subscribe">
-                    <input type="checkbox" id="subscribe" name="subscribe">
-                    Please subscribe me to the monthly newsletter
-                </label>
-
-                <button type="submit">Send Message</button>
-            </form>
-        </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 White Water Rafting | Jomel</p>
+        <p>&copy; 2026 White Water Rafting Company | Jomel</p>
 
         <nav>
             <a href="https://facebook.com">Facebook</a>
             <a href="https://instagram.com">Instagram</a>
+            <a href="https://twitter.com">Twitter</a>
         </nav>
     </footer>
 
