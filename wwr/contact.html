@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact us for questions about our rafting trips and services.">
+    <meta name="author" content="Jomel">
+    <title>Contact Us - White Water Rafting</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/logo.png" alt="White Water Rafting Logo">
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+
+        <section class="contact-info">
+            <h2>Our Information</h2>
+
+            <p><strong>Address:</strong> 123 River Road, Adventure City</p>
+            <p><strong>Phone:</strong> (123) 456-7890</p>
+            <p><strong>Email:</strong> info@whitewaterrafting.com</p>
+
+            <iframe
+                src="https://maps.google.com/maps?q=Grand%20Canyon&t=&z=10&ie=UTF8&iwloc=&output=embed"
+                width="400"
+                height="300"
+                title="Map showing our location">
+            </iframe>
+        </section>
+
+        <section class="employees">
+            <h2>Meet Our Team</h2>
+
+            <figure>
+                <img src="images/employee1.jpg" alt="John Smith">
+                <figcaption>John Smith - Rafting Guide</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/employee2.jpg" alt="Sarah Jones">
+                <figcaption>Sarah Jones - Customer Service</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/employee3.jpg" alt="Michael Brown">
+                <figcaption>Michael Brown - Manager</figcaption>
+            </figure>
+        </section>
+
+        <section class="contact-form">
+            <h2>Send Us a Message</h2>
+
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <fieldset>
+                    <legend>Purpose of Message:</legend>
+
+                    <label for="general">
+                        <input type="radio" id="general" name="purpose" value="general">
+                        General Inquiry
+                    </label>
+
+                    <label for="reservation">
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
+                        Reservation Question
+                    </label>
+
+                    <label for="suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <label for="subscribe">
+                    <input type="checkbox" id="subscribe" name="subscribe">
+                    Please subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 White Water Rafting | Jomel</p>
+
+        <nav>
+            <a href="https://facebook.com">Facebook</a>
+            <a href="https://instagram.com">Instagram</a>
+        </nav>
+    </footer>
+
+</body>
+</html>
