@@ -1,73 +1,68 @@
 
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact White Water Rafting Company for questions, reservations, and information about our rafting services.">
+    <meta name="description" content="Contact Aqua Flow Adventures for questions, reservations, and information about our whitewater rafting adventures.">
     <meta name="author" content="Jomel Lim-it">
-    <title>Contact Us | White Water Rafting</title>
+    <title>Contact Us | Aqua Flow Adventures</title>
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
-
     <header>
-        <img src="images/logo.png" alt="White Water Rafting Logo">
+        <img src="images/logo.png" alt="Aqua Flow Adventures Logo">
 
         <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="trips.html">Trips</a>
-            <a href="contact.html">Contact Us</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
+        <h1>Contact Aqua Flow Adventures</h1>
 
-        <h1>White Water Rafting Company</h1>
-
-        <!-- Company Information -->
         <section class="company-info">
+            <h2>Get in Touch With Us</h2>
 
-            <h2>Contact Information</h2>
-
-            <p><strong>123 Main River Street</strong></p>
-            <p>Kolob, California</p>
-            <p>+1 999 999 9999</p>
-            <p>info@whitewater.com</p>
-
+            <p><strong>Address:</strong> 123 River Road, Adventure City</p>
+            <p><strong>Phone:</strong> +1 999 999 9999</p>
+            <p><strong>Email:</strong> info@aquaflowadventures.com</p>
         </section>
 
-        <!-- Map and Contact Form -->
         <div class="contact-container">
 
             <div class="map">
                 <iframe
-                    src="https://maps.google.com/maps?q=Kolob%20Canyons&t=&z=10&ie=UTF8&iwloc=&output=embed"
+                    src="https://maps.google.com/maps?q=Grand%20Canyon&t=&z=10&ie=UTF8&iwloc=&output=embed"
                     width="100%"
                     height="300"
-                    title="Map showing our company location"
+                    title="Aqua Flow Adventures Location"
                     loading="lazy">
                 </iframe>
             </div>
 
             <section class="contact-form">
+                <h2>Send Us a Message</h2>
 
                 <form>
-
                     <div class="form-row">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
                     </div>
 
                     <div class="form-row">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="Your email" required>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
                     </div>
 
                     <fieldset>
-                        <legend>Message Purpose</legend>
+                        <legend>Purpose of Message:</legend>
 
                         <label for="general">
                             <input type="radio" id="general" name="purpose" value="general">
@@ -83,12 +78,11 @@
                             <input type="radio" id="suggestion" name="purpose" value="suggestion">
                             Website Suggestion
                         </label>
-
                     </fieldset>
 
                     <div class="form-row">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="4" placeholder="Type here..." required></textarea>
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
                     </div>
 
                     <div class="newsletter">
@@ -99,39 +93,31 @@
                     </div>
 
                     <button type="submit">Get in Touch!</button>
-
                 </form>
-
             </section>
 
         </div>
 
-        <!-- Employee Profiles -->
         <section class="employees">
-
             <h2>We Are Here to Serve You</h2>
 
             <div class="employee-container">
-
                 <figure>
-                    <img src="images/employee1.jpg" alt="First employee profile">
+                    <img src="images/employee1.jpg" alt="Aqua Flow Adventures rafting guide">
                     <figcaption>John Smith - Rafting Guide</figcaption>
                 </figure>
 
                 <figure>
-                    <img src="images/employee2.jpg" alt="Second employee profile">
+                    <img src="images/employee2.jpg" alt="Aqua Flow Adventures customer service employee">
                     <figcaption>Sarah Jones - Customer Service</figcaption>
                 </figure>
 
                 <figure>
-                    <img src="images/employee3.jpg" alt="Third employee profile">
+                    <img src="images/employee3.jpg" alt="Aqua Flow Adventures manager">
                     <figcaption>Michael Brown - Manager</figcaption>
                 </figure>
-
             </div>
-
         </section>
-
     </main>
 
     <footer>
@@ -151,6 +137,5 @@
             </a>
         </nav>
     </footer>
-
 </body>
 </html>
